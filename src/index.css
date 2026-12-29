@@ -1,0 +1,161 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Colors */
+  --color-canvas: #143A2C;
+  --color-on-canvas: #F6E4C2;
+  --color-night-canvas: #0E0A09;
+  --color-night-surface: #14100E;
+  --color-night-container: #1E1916;
+  --color-surface: #0E0A09;
+  --color-on-surface: #F6E4C2;
+  --color-surface-container-low: #14100E;
+  --color-on-surface-container-low: #F6E4C2;
+  --color-surface-container: #241E1A;
+  --color-on-surface-container: #F6E4C2;
+  --color-surface-container-high: #3B322B;
+  --color-on-surface-container-high: #F6E4C2;
+  --color-cream: #F6E4C2;
+  --color-on-cream: #0E0A09;
+  --color-accent: #D49854;
+  --color-on-accent: #0E0A09;
+  --color-accent-container: #3B2814;
+  --color-on-accent-container: #F6E4C2;
+  --color-text-muted: #C4B49A;
+  --color-text-secondary: #EADDC2;
+  --color-outline: #3B322B;
+  --color-outline-subtle: #2A231E;
+  --color-success: #7BDCB5;
+  --color-on-success: #0E0A09;
+  --color-error: #EE5A43;
+  --color-on-error: #0E0A09;
+
+  /* Border radii */
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  /* Spacing tokens */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section-sm: 48px;
+  --spacing-section-lg: 80px;
+  --spacing-page-margin-mobile: 20px;
+  --spacing-page-margin-desktop: 48px;
+
+  /* Font families */
+  --font-display: "Fraunces", Georgia, serif;
+  --font-headline: "Fraunces", Georgia, serif;
+  --font-title: "Instrument Sans", system-ui, sans-serif;
+  --font-body: "Instrument Sans", system-ui, sans-serif;
+  --font-label: "Instrument Sans", system-ui, sans-serif;
+  --font-mono: "Red Hat Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Type scale */
+  --text-display-lg: 4rem;
+  --text-display-lg--line-height: 4.25rem;
+  --text-display-lg--letter-spacing: -1.5px;
+  --text-display-lg--font-weight: 800;
+
+  --text-display-lg-mobile: 2rem;
+  --text-display-lg-mobile--line-height: 2.25rem;
+  --text-display-lg-mobile--letter-spacing: -0.75px;
+  --text-display-lg-mobile--font-weight: 800;
+
+  --text-headline-lg: 2.25rem;
+  --text-headline-lg--line-height: 2.625rem;
+  --text-headline-lg--letter-spacing: -0.5px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-lg-mobile: 1.625rem;
+  --text-headline-lg-mobile--line-height: 2rem;
+  --text-headline-lg-mobile--letter-spacing: -0.25px;
+  --text-headline-lg-mobile--font-weight: 700;
+
+  --text-headline-md: 1.5rem;
+  --text-headline-md--line-height: 1.875rem;
+  --text-headline-md--letter-spacing: -0.25px;
+  --text-headline-md--font-weight: 700;
+
+  --text-title-lg: 1.125rem;
+  --text-title-lg--line-height: 1.625rem;
+  --text-title-lg--font-weight: 600;
+
+  --text-body-lg: 1.0625rem;
+  --text-body-lg--line-height: 1.6875rem;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 0.9375rem;
+  --text-body-md--line-height: 1.5rem;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 0.875rem;
+  --text-label-lg--line-height: 1.25rem;
+  --text-label-lg--letter-spacing: 0.1px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-sm: 0.75rem;
+  --text-label-sm--line-height: 1rem;
+  --text-label-sm--letter-spacing: 0.4px;
+  --text-label-sm--font-weight: 500;
+
+  --text-mono-sm: 0.8125rem;
+  --text-mono-sm--line-height: 1.25rem;
+  --text-mono-sm--font-weight: 400;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-on-canvas);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 160ms ease-out, color 160ms ease-out;
+  }
+
+  html.dark body {
+    background-color: var(--color-night-canvas);
+  }
+
+  ::selection {
+    background-color: var(--color-cream);
+    color: var(--color-on-cream);
+  }
+}
+
+.vertical-nav-label {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+@keyframes packetFlow {
+  0% {
+    stroke-dashoffset: 24;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-packet {
+  stroke-dasharray: 6 6;
+  animation: packetFlow 1.1s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-packet {
+    animation: none;
+  }
+}

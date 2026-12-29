@@ -1,0 +1,323 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vishnu Gadekar — Forward Deployed Engineer</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1ac900eda8ff5ac5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas': '#143A2C',
+        'on-canvas': '#F6E4C2',
+        'night-canvas': '#0E0A09',
+        'night-surface': '#14100E',
+        'night-container': '#1E1916',
+        'surface': '#0E0A09',
+        'on-surface': '#F6E4C2',
+        'surface-container-low': '#14100E',
+        'on-surface-container-low': '#F6E4C2',
+        'surface-container': '#241E1A',
+        'on-surface-container': '#F6E4C2',
+        'surface-container-high': '#3B322B',
+        'on-surface-container-high': '#F6E4C2',
+        'cream': '#F6E4C2',
+        'on-cream': '#0E0A09',
+        'accent': '#D49854',
+        'on-accent': '#0E0A09',
+        'accent-container': '#3B2814',
+        'on-accent-container': '#F6E4C2',
+        'text-muted': '#C4B49A',
+        'text-secondary': '#EADDC2',
+        'outline': '#3B322B',
+        'outline-subtle': '#2A231E',
+        'success': '#7BDCB5',
+        'on-success': '#0E0A09',
+        'error': '#EE5A43',
+        'on-error': '#0E0A09',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '10px',
+        'lg': '14px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin-mobile': '20px',
+        'page-margin-desktop': '48px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'packet-pulse': '2400ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'packet-pulse': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'packet-pulse': 'linear',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @keyframes packetFlowMobile {
+      0% { stroke-dashoffset: 24; }
+      100% { stroke-dashoffset: 0; }
+    }
+    .animate-packet {
+      stroke-dasharray: 6 6;
+      animation: packetFlowMobile 1.1s linear infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .animate-packet { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-canvas dark:bg-night-canvas text-on-canvas font-body antialiased selection:bg-cream selection:text-on-cream transition-colors duration-state-change">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Mobile Header (sergioaoun.com mobile top bar: monogram + status + Day/Night lamp box) -->
+    <header class="sticky top-0 z-30 border-b border-outline-subtle bg-canvas dark:bg-night-canvas">
+      <div class="pl-page-margin-mobile flex items-stretch justify-between">
+        <a href="#top" class="py-gutter-md flex items-center gap-gutter-sm">
+          <span class="font-display text-title-lg text-cream" data-design-text-token="title-lg">VG</span>
+          <span class="inline-block h-1.5 w-1.5 rounded-full bg-accent" aria-hidden="true"></span>
+        </a>
+        <div class="flex items-stretch gap-gutter-md">
+          <span class="self-center font-mono text-label-sm text-text-secondary" data-design-text-token="label-sm">0 lost events.</span>
+          <button id="theme-toggle-mobile" type="button" aria-label="Toggle Day and Night theme" class="px-gutter-md py-gutter-sm bg-night-canvas dark:bg-surface-container border-l border-outline-subtle flex flex-col items-center justify-center font-mono text-label-sm text-on-canvas">
+            <span class="material-symbols-outlined text-title-lg text-accent" id="theme-icon-mobile" aria-hidden="true">light</span>
+            <span id="theme-label-mobile" data-design-text-token="label-sm">Day</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Mobile Hero (sergioaoun.com mobile: Headline + Portrait at top on green, then Bio + CTAs on dark below) -->
+      <section class="border-b border-outline-subtle">
+        <!-- Top Forest Green Zone: Giant Headline + Portrait -->
+        <div class="bg-canvas dark:bg-night-canvas pt-gutter-lg">
+          <div class="px-page-margin-mobile">
+            <h1 class="font-display text-display-lg-mobile text-cream text-balance" data-design-text-token="display-lg-mobile">
+              Every event<br>gets delivered.
+            </h1>
+          </div>
+
+          <div class="relative mt-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC3k_a1B0Q49K2YsuM4xVGeU4dF4--qWrWA6WQlyoZWuWs7dz-q3bk_m4VJftUV0RjpP1pa_XUGLWhI4QdrrqcHy9hZA9jELrnsMUZDuFAz23318DMx4FVib_xf6pWhFljbUCXzQyNBgBkA8gPV7ZFgyHxo62g8m0Q4ZjpYbGgtJpB-q75EdHSgQxIbr_eZe6jLg44Ig_tTnvmeoMpoEzHz3MIOmDdyh82_jjesmKfhiDqoaCnBHXxGcA" alt="Editorial portrait of Vishnu Gadekar in a navy blazer at a wooden desk with a rotary phone" class="w-full h-80 block object-cover object-top" data-stitch-original-src="da967277911b14ec===../../uploads/myprofile-46fffa.jpg">
+            <div class="absolute bottom-gutter-lg left-page-margin-mobile">
+              <span class="inline-block rounded-sm bg-cream px-gutter-md py-gutter-xs font-label text-label-sm text-on-cream" data-design-text-token="label-sm">Events don&#39;t die here.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Soot Black Zone: Lead-in + CTAs + Bio -->
+        <div class="bg-surface px-page-margin-mobile py-gutter-lg flex flex-col gap-gutter-md">
+          <p class="font-title text-title-lg text-on-surface text-pretty" data-design-text-token="title-lg">
+            Vishnu Gadekar. Forward Deployed Engineer in Pune.
+          </p>
+
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <a href="#projects" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs rounded-sm bg-cream px-gutter-md py-gutter-sm font-label text-label-lg text-on-cream">
+              <span data-design-text-token="label-lg">Inspect systems</span>
+            </a>
+            <a href="https://github.com/VishnuGadekar7" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center rounded-sm border border-cream px-gutter-md py-gutter-sm font-label text-label-lg text-cream">
+              <span data-design-text-token="label-lg">GitHub</span>
+            </a>
+          </div>
+
+          <p class="font-body text-body-md text-text-secondary text-pretty" data-design-text-token="body-md">
+            I build reliable APIs, webhook proxies, real-time data pipelines, and applied PyTorch systems end to end. When an event fires, it arrives.
+          </p>
+        </div>
+      </section>
+
+      <!-- Mobile Projects: Each shown differently -->
+      <section id="projects" class="py-section-sm border-b border-outline-subtle">
+        <div class="px-page-margin-mobile flex flex-col gap-section-sm">
+          <div>
+            <h2 class="font-headline text-headline-lg-mobile text-on-canvas mb-gutter-xs" data-design-text-token="headline-lg-mobile">
+              Systems built to ship
+            </h2>
+            <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">
+              Each project shown through its core architecture or output.
+            </p>
+          </div>
+
+          <!-- 1. HookGuard: Live Trace Ledger -->
+          <article class="rounded-md border border-outline-subtle bg-surface-container-low p-gutter-md flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-label-sm text-accent" data-design-text-token="label-sm">01 · HOOKGUARD</span>
+              <span class="rounded bg-success px-gutter-sm py-gutter-xs font-mono text-label-sm text-on-success" data-design-text-token="label-sm">200 OK</span>
+            </div>
+            <h3 class="font-headline text-headline-md text-on-surface-container-low" data-design-text-token="headline-md">Webhook reliability proxy</h3>
+            <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">
+              Queues events from Razorpay, Stripe, and GitHub and retries automatically when customer servers crash or sleep.
+            </p>
+            <div class="rounded border border-outline bg-surface p-gutter-sm flex flex-col gap-gutter-xs font-mono text-label-sm tabular-nums">
+              <div class="flex justify-between">
+                <span class="text-text-muted" data-design-text-token="label-sm">Stripe · invoice.paid</span>
+                <span class="text-success" data-design-text-token="label-sm">200 OK</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-text-muted" data-design-text-token="label-sm">Razorpay · order.paid</span>
+                <span class="text-accent" data-design-text-token="label-sm">RETRY #2</span>
+              </div>
+            </div>
+            <a href="https://github.com/VishnuGadekar7/HookGuard" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-accent">
+              <span data-design-text-token="label-lg">GitHub repository</span>
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_outward</span>
+            </a>
+          </article>
+
+          <!-- 2. Forest Cover Monitoring: Satellite Segmentation Image -->
+          <article class="flex flex-col gap-gutter-md">
+            <div class="rounded-md border border-outline bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDKF3HBIYunl1SuRUL6dhtYZyTTSDqbDHJB5JJ_F1MuE6I-UBErPuOsjpKBdUkblt7BQOd5d8i0nT0LBqWx_xXoMyZzMFFqq17Buu-JqTQmsRjTV3DRJkYP-XwIAGFVnAcuwWKPekQ6OAcoGG7dCYXcW5VIKDCHs_J9trQtqMwijRpJaL8V91VfvpYKZmtrN_7hgK3p_TlByYmL0_hC7oi87YjmciBvmykGcNKoUtrZjImfmeb18l_ESO14-kcvvM7a" alt="Satellite semantic segmentation change map" class="w-full h-48 object-cover" data-stitch-original-src="05fc05ec42134891===../../images/forest_segmentation_map.jpg">
+              <div class="px-gutter-md py-gutter-sm flex items-center justify-between bg-surface">
+                <span class="font-mono text-label-sm text-text-secondary" data-design-text-token="label-sm">ISRO PRESENTATION</span>
+                <span class="font-mono text-label-sm text-accent tabular-nums" data-design-text-token="label-sm">96.0% TransUNet</span>
+              </div>
+            </div>
+            <h3 class="font-headline text-headline-md text-on-canvas" data-design-text-token="headline-md">Forest Cover Monitoring</h3>
+            <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">
+              PyTorch + FastAPI + Next.js platform generating pixel-level deforestation change maps from satellite imagery.
+            </p>
+            <a href="https://github.com/VishnuGadekar7/forest-cover-monitoring" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-accent">
+              <span data-design-text-token="label-lg">Explore segmentation repo</span>
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_outward</span>
+            </a>
+          </article>
+
+          <!-- 3. 2Win: Hardware-to-Cloud Pipeline Strip -->
+          <article class="rounded-md border border-outline-subtle bg-surface-container-low p-gutter-md flex flex-col gap-gutter-md">
+            <span class="font-mono text-label-sm text-accent" data-design-text-token="label-sm">03 · IEEE PAPER (SEP 2026)</span>
+            <h3 class="font-headline text-headline-md text-on-surface-container-low" data-design-text-token="headline-md">2Win Digital Twin</h3>
+            <div class="rounded border border-outline bg-surface p-gutter-sm flex items-center justify-between font-mono text-label-sm">
+              <span class="text-on-surface" data-design-text-token="label-sm">ESP32</span>
+              <span class="text-accent" data-design-text-token="label-sm">-&gt;</span>
+              <span class="text-on-surface" data-design-text-token="label-sm">MQTT</span>
+              <span class="text-accent" data-design-text-token="label-sm">-&gt;</span>
+              <span class="text-success" data-design-text-token="label-sm">ML Risk</span>
+            </div>
+            <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">
+              Real-time wearable vitals ingestion into a preventive healthcare digital twin with Random Forest &amp; NN risk scoring.
+            </p>
+          </article>
+
+          <!-- 4. SOPHYRA: Editorial + Adaptive Loop -->
+          <article class="border-l-2 border-accent pl-gutter-md flex flex-col gap-gutter-sm">
+            <span class="font-mono text-label-sm text-accent" data-design-text-token="label-sm">04 · RECKON 6.0 FINALIST (1,000+ TEAMS)</span>
+            <h3 class="font-headline text-headline-md text-on-canvas" data-design-text-token="headline-md">SOPHYRA Adaptive Learning</h3>
+            <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">
+              Built in 24 hours: generates custom courses from learner pace and recalibrates via quiz scores and YouTube API.
+            </p>
+            <a href="https://github.com/VishnuGadekar7/sophyra" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-accent">
+              <span data-design-text-token="label-lg">View SOPHYRA source</span>
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_outward</span>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Mobile Experience -->
+      <section id="experience" class="py-section-sm border-b border-outline-subtle">
+        <div class="px-page-margin-mobile flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-lg-mobile text-on-canvas" data-design-text-token="headline-lg-mobile">Experience</h2>
+          <div class="flex flex-col divide-y divide-outline-subtle border-t border-b border-outline-subtle">
+            <div class="py-gutter-md">
+              <p class="font-mono text-label-sm text-accent" data-design-text-token="label-sm">JUN – AUG 2026 · TECHMAHINDRA</p>
+              <h3 class="font-title text-title-lg text-on-canvas mt-gutter-xs" data-design-text-token="title-lg">AI Intern</h3>
+              <p class="font-body text-body-md text-text-secondary mt-gutter-xs" data-design-text-token="body-md">Multilingual LLM Q&amp;A dataset pipeline with automated deduplication and validation.</p>
+            </div>
+            <div class="py-gutter-md">
+              <p class="font-mono text-label-sm text-accent" data-design-text-token="label-sm">JAN – MAY 2026 · DIGITIZE PLANET</p>
+              <h3 class="font-title text-title-lg text-on-canvas mt-gutter-xs" data-design-text-token="title-lg">Full Stack Developer</h3>
+              <p class="font-body text-body-md text-text-secondary mt-gutter-xs" data-design-text-token="body-md">Cut DB query time by ~30% and media load overhead by ~40% on a production portal.</p>
+            </div>
+            <div class="py-gutter-md">
+              <p class="font-mono text-label-sm text-accent" data-design-text-token="label-sm">JUN – JUL 2025 · COGNIFYZ</p>
+              <h3 class="font-title text-title-lg text-on-canvas mt-gutter-xs" data-design-text-token="title-lg">Web Developer</h3>
+              <p class="font-body text-body-md text-text-secondary mt-gutter-xs" data-design-text-token="body-md">Python &amp; FastAPI REST APIs for a stock prediction web app.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Mobile Footer -->
+    <footer id="contact" class="py-section-sm bg-surface">
+      <div class="px-page-margin-mobile flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Let&#39;s build reliable systems.</h2>
+        <p class="font-mono text-mono-sm text-text-muted" data-design-text-token="mono-sm">vishnugadekar1132@gmail.com</p>
+        <div class="flex flex-wrap gap-gutter-sm">
+          <a href="https://github.com/VishnuGadekar7" target="_blank" rel="noopener noreferrer" class="rounded border border-outline bg-surface-container-low px-gutter-md py-gutter-xs font-label text-label-lg text-on-surface-container-low" data-design-text-token="label-lg">GitHub</a>
+          <a href="https://www.linkedin.com/in/vishnu-gadekar7" target="_blank" rel="noopener noreferrer" class="rounded border border-outline bg-surface-container-low px-gutter-md py-gutter-xs font-label text-label-lg text-on-surface-container-low" data-design-text-token="label-lg">LinkedIn</a>
+          <a href="https://leetcode.com/u/vishnuGadekar/" target="_blank" rel="noopener noreferrer" class="rounded border border-outline bg-surface-container-low px-gutter-md py-gutter-xs font-label text-label-lg text-on-surface-container-low" data-design-text-token="label-lg">LeetCode</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var themeBtn = document.getElementById('theme-toggle-mobile');
+      var themeIcon = document.getElementById('theme-icon-mobile');
+      var themeLabel = document.getElementById('theme-label-mobile');
+      if (themeBtn) {
+        themeBtn.addEventListener('click', function () {
+          var isDark = document.documentElement.classList.toggle('dark');
+          if (themeLabel) themeLabel.textContent = isDark ? 'Night' : 'Day';
+          if (themeIcon) themeIcon.textContent = isDark ? 'dark_mode' : 'light';
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

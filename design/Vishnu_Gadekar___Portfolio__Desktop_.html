@@ -1,0 +1,648 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vishnu Gadekar — Forward Deployed Engineer</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1ac900eda8ff5ac5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas': '#143A2C',
+        'on-canvas': '#F6E4C2',
+        'night-canvas': '#0E0A09',
+        'night-surface': '#14100E',
+        'night-container': '#1E1916',
+        'surface': '#0E0A09',
+        'on-surface': '#F6E4C2',
+        'surface-container-low': '#14100E',
+        'on-surface-container-low': '#F6E4C2',
+        'surface-container': '#241E1A',
+        'on-surface-container': '#F6E4C2',
+        'surface-container-high': '#3B322B',
+        'on-surface-container-high': '#F6E4C2',
+        'cream': '#F6E4C2',
+        'on-cream': '#0E0A09',
+        'accent': '#D49854',
+        'on-accent': '#0E0A09',
+        'accent-container': '#3B2814',
+        'on-accent-container': '#F6E4C2',
+        'text-muted': '#C4B49A',
+        'text-secondary': '#EADDC2',
+        'outline': '#3B322B',
+        'outline-subtle': '#2A231E',
+        'success': '#7BDCB5',
+        'on-success': '#0E0A09',
+        'error': '#EE5A43',
+        'on-error': '#0E0A09',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '10px',
+        'lg': '14px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin-mobile': '20px',
+        'page-margin-desktop': '48px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'packet-pulse': '2400ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'packet-pulse': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'packet-pulse': 'linear',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @keyframes packetFlow {
+      0% { stroke-dashoffset: 24; }
+      100% { stroke-dashoffset: 0; }
+    }
+    .animate-packet {
+      stroke-dasharray: 6 6;
+      animation: packetFlow 1.1s linear infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .animate-packet { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-canvas dark:bg-night-canvas text-on-canvas font-body antialiased selection:bg-cream selection:text-on-cream transition-colors duration-state-change">
+  <div class="min-h-screen flex">
+
+    <!-- Left Vertical Spine (sergioaoun.com layout) -->
+    <aside class="w-20 shrink-0 sticky top-0 h-auto min-h-screen border-r border-outline-subtle bg-canvas dark:bg-night-canvas flex flex-col justify-between items-center z-40">
+      <!-- Top Monogram -->
+      <a href="#top" class="py-gutter-lg flex flex-col items-center gap-gutter-xs focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent" aria-label="Vishnu Gadekar Home">
+        <span class="font-display text-headline-md text-on-canvas" data-design-text-token="headline-md">VG</span>
+        <span class="inline-block h-1.5 w-1.5 rounded-full bg-accent" aria-hidden="true"></span>
+      </a>
+
+      <!-- Vertical Rotated Navigation -->
+      <nav aria-label="Primary navigation" class="flex flex-col items-center gap-gutter-xl">
+        <a href="#top" class="bg-cream text-on-cream px-gutter-sm py-gutter-md font-label text-label-lg whitespace-nowrap" style="writing-mode: vertical-rl; transform: rotate(180deg);" data-design-text-token="label-lg">Start</a>
+        <a href="#projects" class="text-text-secondary hover:text-accent font-label text-label-lg whitespace-nowrap transition-colors duration-state-change" style="writing-mode: vertical-rl; transform: rotate(180deg);" data-design-text-token="label-lg">Systems</a>
+        <a href="#experience" class="text-text-secondary hover:text-accent font-label text-label-lg whitespace-nowrap transition-colors duration-state-change" style="writing-mode: vertical-rl; transform: rotate(180deg);" data-design-text-token="label-lg">Experience</a>
+        <a href="#skills" class="text-text-secondary hover:text-accent font-label text-label-lg whitespace-nowrap transition-colors duration-state-change" style="writing-mode: vertical-rl; transform: rotate(180deg);" data-design-text-token="label-lg">Stack</a>
+        <a href="#contact" class="text-text-secondary hover:text-accent font-label text-label-lg whitespace-nowrap transition-colors duration-state-change" style="writing-mode: vertical-rl; transform: rotate(180deg);" data-design-text-token="label-lg">Contact</a>
+      </nav>
+
+      <!-- Bottom Day / Night Lamp Toggle -->
+      <button id="theme-toggle-desktop" type="button" aria-label="Toggle Day and Night theme" class="w-full py-gutter-md bg-night-canvas dark:bg-surface-container border-t border-outline-subtle flex flex-col items-center gap-gutter-xs text-on-canvas hover:text-accent transition-colors duration-state-change cursor-pointer">
+        <span class="material-symbols-outlined text-title-lg text-accent" id="theme-icon-desktop" aria-hidden="true">light</span>
+        <span class="font-mono text-label-sm" id="theme-label-desktop" data-design-text-token="label-sm">Day</span>
+      </button>
+    </aside>
+
+    <!-- Main Content Column -->
+    <div class="flex-1 min-w-0 flex flex-col">
+
+    <main id="top" class="flex-1">
+
+      <!-- Hero Section (sergioaoun.com two-column editorial composition + Vishnu's Portrait under Lamp) -->
+      <section class="relative border-b border-outline-subtle bg-canvas dark:bg-night-canvas transition-colors duration-state-change overflow-hidden">
+        <div class="max-w-7xl mx-auto pl-page-margin-desktop">
+          <div class="grid grid-cols-12 gap-gutter-md items-end min-h-[620px]">
+
+            <!-- Left Column: Giant 2-Line Headline + About Vishnu + Sharp Cream & Outlined CTAs -->
+            <div class="col-span-6 flex flex-col gap-gutter-lg py-section-md pr-gutter-lg z-10">
+              <h1 class="font-display text-display-lg text-cream" data-design-text-token="display-lg">
+                Every event<br>gets delivered.
+              </h1>
+
+              <p class="font-title text-title-lg text-on-canvas text-pretty max-w-lg" data-design-text-token="title-lg">
+                Vishnu Gadekar. Forward Deployed Engineer in Pune.
+              </p>
+
+              <p class="font-body text-body-lg text-text-secondary text-pretty max-w-md" data-design-text-token="body-lg">
+                I build reliable APIs, webhook proxies, real-time data pipelines, and applied PyTorch systems end to end. When an event fires, it arrives.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                <a href="#projects" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm rounded-sm bg-cream px-gutter-lg py-gutter-md font-label text-label-lg text-on-cream transition-opacity duration-state-change hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent">
+                  <span data-design-text-token="label-lg">Inspect shipped systems</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+                </a>
+
+                <a href="https://github.com/VishnuGadekar7" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm rounded-sm border border-cream bg-transparent px-gutter-lg py-gutter-md font-label text-label-lg text-cream transition-colors duration-state-change hover:bg-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent">
+                  <span data-design-text-token="label-lg">GitHub</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Column: Overhead Pendant Lamp + User's Portrait + Floating Cream Callout -->
+            <div class="col-span-6 relative flex flex-col justify-end items-end self-stretch">
+              <!-- Overhead Pendant Lamp (sergioaoun.com signature element) -->
+              <div class="w-full flex justify-center pointer-events-none z-10 -mb-6" aria-hidden="true">
+                <svg viewBox="0 0 260 96" class="w-52 h-auto">
+                  <defs>
+                    <linearGradient id="lampConeDesktop" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#F6E4C2" stop-opacity="0.16"></stop>
+                      <stop offset="100%" stop-color="#F6E4C2" stop-opacity="0"></stop>
+                    </linearGradient>
+                  </defs>
+                  <polygon points="82,62 178,62 245,96 15,96" fill="url(#lampConeDesktop)"></polygon>
+                  <line x1="130" y1="0" x2="130" y2="26" stroke="#0E0A09" stroke-width="3"></line>
+                  <path d="M 114 26 L 146 26 L 178 62 L 82 62 Z" fill="#14100E" stroke="#3B322B" stroke-width="1"></path>
+                  <ellipse cx="130" cy="62" rx="48" ry="4" fill="#F6E4C2" fill-opacity="0.85"></ellipse>
+                </svg>
+              </div>
+              <div class="relative w-full flex items-end justify-end">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC3k_a1B0Q49K2YsuM4xVGeU4dF4--qWrWA6WQlyoZWuWs7dz-q3bk_m4VJftUV0RjpP1pa_XUGLWhI4QdrrqcHy9hZA9jELrnsMUZDuFAz23318DMx4FVib_xf6pWhFljbUCXzQyNBgBkA8gPV7ZFgyHxo62g8m0Q4ZjpYbGgtJpB-q75EdHSgQxIbr_eZe6jLg44Ig_tTnvmeoMpoEzHz3MIOmDdyh82_jjesmKfhiDqoaCnBHXxGcA" alt="Editorial portrait of Vishnu Gadekar in a navy blazer at a wooden desk with a rotary phone" class="w-full max-h-[540px] block object-cover object-top" data-stitch-original-src="da967277911b14ec===../../uploads/myprofile-46fffa.jpg">
+                <!-- Seamless Left-Edge Blend into Canvas -->
+                <div class="pointer-events-none absolute inset-y-0 left-0 w-24 bg-gradient-to-r from-canvas dark:from-night-canvas to-transparent" aria-hidden="true"></div>
+                <!-- Floating Cream Callout Pill (sergioaoun.com bottom-desk pill) -->
+                <div class="absolute bottom-gutter-lg left-1/2 -translate-x-1/2 z-10">
+                  <span class="inline-block rounded-sm bg-cream px-gutter-md py-gutter-xs font-label text-label-lg text-on-cream whitespace-nowrap" data-design-text-token="label-lg">Events don&#39;t die here.</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section: Each project shown differently, no rows of identical cards -->
+      <section id="projects" class="py-section-lg border-b border-outline-subtle">
+        <div class="max-w-7xl mx-auto px-page-margin-desktop flex flex-col gap-section-lg">
+
+          <div class="max-w-2xl">
+            <h2 class="font-headline text-headline-lg text-on-canvas mb-gutter-sm" data-design-text-token="headline-lg">
+              Systems built to ship
+            </h2>
+            <p class="font-body text-body-lg text-text-secondary text-pretty" data-design-text-token="body-lg">
+              Four production-minded architectures connecting hardware, ML models, and external APIs—each presented through the artifact that defines it.
+            </p>
+          </div>
+
+          <!-- PROJECT 1: HookGuard — Split Architectural Console + Live Event Trace -->
+          <article class="rounded-md border border-outline-subtle bg-surface-container-low p-gutter-xl grid grid-cols-12 gap-gutter-xl items-start">
+            <div class="col-span-5 flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="font-mono text-label-sm text-accent tabular-nums" data-design-text-token="label-sm">01 · 2026</span>
+                <span class="font-mono text-label-sm text-text-muted" data-design-text-token="label-sm">· Webhook Reliability Platform</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-on-surface-container-low" data-design-text-token="headline-md">HookGuard</h3>
+              <dl class="flex flex-col gap-gutter-md">
+                <div>
+                  <dt class="font-mono text-label-sm text-text-muted mb-gutter-xs" data-design-text-token="label-sm">PROBLEM</dt>
+                  <dd class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">Webhook providers drop events or fail silently when customer servers crash, sleep, or redeploy.</dd>
+                </div>
+                <div>
+                  <dt class="font-mono text-label-sm text-text-muted mb-gutter-xs" data-design-text-token="label-sm">WHAT I BUILT</dt>
+                  <dd class="font-body text-body-md text-on-surface-container-low" data-design-text-token="body-md">A resilient proxy layer between Razorpay, Stripe, and GitHub and the target server—queuing payloads, retrying automatically on downtime, and streaming live delivery state.</dd>
+                </div>
+                <div>
+                  <dt class="font-mono text-label-sm text-accent mb-gutter-xs" data-design-text-token="label-sm">RESULT</dt>
+                  <dd class="font-body text-body-md text-on-surface-container-low" data-design-text-token="body-md">Zero dropped webhooks across simulated server crashes with real-time Socket.io status visibility.</dd>
+                </div>
+              </dl>
+              <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
+                <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="rounded border border-outline bg-surface-container px-gutter-sm py-gutter-xs font-mono text-label-sm text-text-secondary" data-design-text-token="label-sm">Next.js</span>
+                <span class="rounded border border-outline bg-surface-container px-gutter-sm py-gutter-xs font-mono text-label-sm text-text-secondary" data-design-text-token="label-sm">React.js</span>
+                <span class="rounded border border-outline bg-surface-container px-gutter-sm py-gutter-xs font-mono text-label-sm text-text-secondary" data-design-text-token="label-sm">Socket.io</span>
+                <span class="rounded border border-outline bg-surface-container px-gutter-sm py-gutter-xs font-mono text-label-sm text-text-secondary" data-design-text-token="label-sm">Proxy Queue</span>
+              </div>
+              <div class="pt-gutter-xs">
+                <a href="https://github.com/VishnuGadekar7/HookGuard" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-accent hover:underline">
+                  <span data-design-text-token="label-lg">Inspect HookGuard repository</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_outward</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Large Interactive-Style Event Trace Console -->
+            <div class="col-span-7 rounded border border-outline bg-surface p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between border-b border-outline-subtle pb-gutter-sm">
+                <span class="font-mono text-label-sm text-text-secondary" data-design-text-token="label-sm">LIVE DELIVERY LEDGER · PROXY -&gt; TARGET</span>
+                <span class="rounded bg-success px-gutter-sm py-gutter-xs font-mono text-label-sm text-on-success tabular-nums" data-design-text-token="label-sm">WORKER ACTIVE</span>
+              </div>
+              <div class="flex flex-col gap-gutter-sm font-mono text-mono-sm tabular-nums">
+                <div class="grid grid-cols-12 gap-gutter-sm items-center rounded bg-surface-container-low px-gutter-md py-gutter-sm">
+                  <span class="col-span-3 text-text-muted" data-design-text-token="mono-sm">evt_94a2c1</span>
+                  <span class="col-span-3 text-on-surface" data-design-text-token="mono-sm">Stripe</span>
+                  <span class="col-span-3 text-text-secondary" data-design-text-token="mono-sm">invoice.paid</span>
+                  <span class="col-span-3 text-right text-success" data-design-text-token="mono-sm">200 OK (14ms)</span>
+                </div>
+                <div class="grid grid-cols-12 gap-gutter-sm items-center rounded bg-surface-container-low px-gutter-md py-gutter-sm">
+                  <span class="col-span-3 text-text-muted" data-design-text-token="mono-sm">evt_94a1f8</span>
+                  <span class="col-span-3 text-on-surface" data-design-text-token="mono-sm">Razorpay</span>
+                  <span class="col-span-3 text-text-secondary" data-design-text-token="mono-sm">order.paid</span>
+                  <span class="col-span-3 text-right text-accent" data-design-text-token="mono-sm">RETRY #2 -&gt; 200</span>
+                </div>
+                <div class="grid grid-cols-12 gap-gutter-sm items-center rounded bg-surface-container-low px-gutter-md py-gutter-sm">
+                  <span class="col-span-3 text-text-muted" data-design-text-token="mono-sm">evt_94a0d4</span>
+                  <span class="col-span-3 text-on-surface" data-design-text-token="mono-sm">GitHub</span>
+                  <span class="col-span-3 text-text-secondary" data-design-text-token="mono-sm">push.main</span>
+                  <span class="col-span-3 text-right text-error" data-design-text-token="mono-sm">502 -&gt; QUEUED</span>
+                </div>
+              </div>
+              <!-- Sequence Diagram Strip -->
+              <svg viewBox="0 0 600 96" class="w-full h-auto mt-gutter-xs" role="img" aria-label="Sequence flow from Provider to HookGuard Queue to Retry Worker to Target Server">
+                <rect x="8" y="20" width="116" height="56" rx="6" fill="#241E1A" stroke="#3B322B"></rect>
+                <text x="22" y="45" fill="#F6E4C2" font-family="Red Hat Mono, monospace" font-size="11">1. Provider</text>
+                <text x="22" y="62" fill="#C4B49A" font-family="Red Hat Mono, monospace" font-size="10">POST /hook</text>
+
+                <line x1="124" y1="48" x2="164" y2="48" stroke="#D49854" stroke-width="2"></line>
+                <rect x="164" y="20" width="128" height="56" rx="6" fill="#14100E" stroke="#D49854"></rect>
+                <text x="178" y="45" fill="#D49854" font-family="Red Hat Mono, monospace" font-size="11">2. Proxy Queue</text>
+                <text x="178" y="62" fill="#EADDC2" font-family="Red Hat Mono, monospace" font-size="10">ACK 202 fast</text>
+
+                <line x1="292" y1="48" x2="332" y2="48" stroke="#D49854" stroke-width="2"></line>
+                <rect x="332" y="20" width="124" height="56" rx="6" fill="#241E1A" stroke="#3B322B"></rect>
+                <text x="346" y="45" fill="#F6E4C2" font-family="Red Hat Mono, monospace" font-size="11">3. Retry Loop</text>
+                <text x="346" y="62" fill="#C4B49A" font-family="Red Hat Mono, monospace" font-size="10">backoff 2^n</text>
+
+                <line x1="456" y1="48" x2="496" y2="48" stroke="#7BDCB5" stroke-width="2"></line>
+                <rect x="496" y="20" width="96" height="56" rx="6" fill="#241E1A" stroke="#7BDCB5"></rect>
+                <text x="510" y="45" fill="#7BDCB5" font-family="Red Hat Mono, monospace" font-size="11">4. Server</text>
+                <text x="510" y="62" fill="#F6E4C2" font-family="Red Hat Mono, monospace" font-size="10">200 OK</text>
+              </svg>
+            </div>
+          </article>
+
+          <!-- PROJECT 2: Forest Cover Monitoring — Wide Satellite Visual + Benchmark Matrix -->
+          <article class="grid grid-cols-12 gap-gutter-xl items-center">
+            <div class="col-span-7 flex flex-col gap-gutter-md">
+              <div class="rounded-md border border-outline bg-surface-container-low overflow-hidden">
+                <div class="flex items-center justify-between px-gutter-md py-gutter-sm border-b border-outline-subtle bg-surface">
+                  <span class="font-mono text-label-sm text-text-secondary" data-design-text-token="label-sm">SATELLITE CHANGE-MAP INFERENCE · ISRO PRESENTATION</span>
+                  <span class="font-mono text-label-sm text-accent tabular-nums" data-design-text-token="label-sm">TransUNet · 96.0% Acc</span>
+                </div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDKF3HBIYunl1SuRUL6dhtYZyTTSDqbDHJB5JJ_F1MuE6I-UBErPuOsjpKBdUkblt7BQOd5d8i0nT0LBqWx_xXoMyZzMFFqq17Buu-JqTQmsRjTV3DRJkYP-XwIAGFVnAcuwWKPekQ6OAcoGG7dCYXcW5VIKDCHs_J9trQtqMwijRpJaL8V91VfvpYKZmtrN_7hgK3p_TlByYmL0_hC7oi87YjmciBvmykGcNKoUtrZjImfmeb18l_ESO14-kcvvM7a" alt="Satellite semantic segmentation change map showing forest canopy and highlighted deforestation zones" class="w-full h-80 object-cover" data-stitch-original-src="05fc05ec42134891===../../images/forest_segmentation_map.jpg">
+              </div>
+            </div>
+
+            <div class="col-span-5 flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="font-mono text-label-sm text-accent tabular-nums" data-design-text-token="label-sm">02 · 2025–26</span>
+                <span class="font-mono text-label-sm text-text-muted" data-design-text-token="label-sm">· Earth Observation AI</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-on-canvas" data-design-text-token="headline-md">Forest Cover Monitoring</h3>
+              <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">
+                End-to-end semantic segmentation platform built for ISRO faculty presentation: upload satellite imagery to a FastAPI inference backend and receive pixel-level forest loss and gain metrics.
+              </p>
+
+              <!-- Model Benchmark Comparison -->
+              <div class="rounded border border-outline-subtle bg-surface-container-low p-gutter-md flex flex-col gap-gutter-sm">
+                <span class="font-mono text-label-sm text-text-muted" data-design-text-token="label-sm">PYTORCH MODEL BENCHMARK</span>
+                <div class="flex items-center justify-between font-mono text-mono-sm tabular-nums">
+                  <span class="text-accent" data-design-text-token="mono-sm">TransUNet</span>
+                  <span class="text-accent" data-design-text-token="mono-sm">96.0%</span>
+                </div>
+                <div class="h-2 w-full rounded-full bg-surface-container overflow-hidden">
+                  <div class="h-2 w-11/12 rounded-full bg-accent"></div>
+                </div>
+                <div class="flex items-center justify-between font-mono text-mono-sm tabular-nums">
+                  <span class="text-text-secondary" data-design-text-token="mono-sm">Attention U-Net</span>
+                  <span class="text-text-secondary" data-design-text-token="mono-sm">93.2%</span>
+                </div>
+                <div class="flex items-center justify-between font-mono text-mono-sm tabular-nums">
+                  <span class="text-text-muted" data-design-text-token="mono-sm">ResNet-34</span>
+                  <span class="text-text-muted" data-design-text-token="mono-sm">89.4%</span>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span class="rounded border border-outline-subtle bg-surface-container-low px-gutter-sm py-gutter-xs font-mono text-label-sm text-text-secondary" data-design-text-token="label-sm">PyTorch</span>
+                <span class="rounded border border-outline-subtle bg-surface-container-low px-gutter-sm py-gutter-xs font-mono text-label-sm text-text-secondary" data-design-text-token="label-sm">FastAPI</span>
+                <span class="rounded border border-outline-subtle bg-surface-container-low px-gutter-sm py-gutter-xs font-mono text-label-sm text-text-secondary" data-design-text-token="label-sm">OpenCV</span>
+                <span class="rounded border border-outline-subtle bg-surface-container-low px-gutter-sm py-gutter-xs font-mono text-label-sm text-text-secondary" data-design-text-token="label-sm">Next.js</span>
+              </div>
+
+              <a href="https://github.com/VishnuGadekar7/forest-cover-monitoring" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-accent hover:underline">
+                <span data-design-text-token="label-lg">Explore segmentation repo</span>
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_outward</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- PROJECT 3: 2Win — Full-Width Hardware-to-Cloud Ingestion Pipeline + IEEE Citation -->
+          <article class="rounded-md border border-outline-subtle bg-surface-container-low p-gutter-xl flex flex-col gap-gutter-lg">
+            <div class="flex items-center justify-between gap-gutter-md">
+              <div>
+                <div class="flex items-center gap-gutter-sm mb-gutter-xs">
+                  <span class="font-mono text-label-sm text-accent tabular-nums" data-design-text-token="label-sm">03 · 2025–26</span>
+                  <span class="font-mono text-label-sm text-text-muted" data-design-text-token="label-sm">· IEEE Paper (Sep 2026)</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-on-surface-container-low" data-design-text-token="headline-md">2Win — Preventive Healthcare Digital Twin</h3>
+              </div>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <span class="rounded border border-outline bg-surface-container px-gutter-sm py-gutter-xs font-mono text-label-sm text-text-secondary" data-design-text-token="label-sm">ESP32</span>
+                <span class="rounded border border-outline bg-surface-container px-gutter-sm py-gutter-xs font-mono text-label-sm text-text-secondary" data-design-text-token="label-sm">MQTT</span>
+                <span class="rounded border border-outline bg-surface-container px-gutter-sm py-gutter-xs font-mono text-label-sm text-text-secondary" data-design-text-token="label-sm">Random Forest</span>
+                <span class="rounded border border-outline bg-surface-container px-gutter-sm py-gutter-xs font-mono text-label-sm text-text-secondary" data-design-text-token="label-sm">React.js</span>
+              </div>
+            </div>
+
+            <!-- Horizontal Hardware -> Cloud Pipeline Diagram -->
+            <div class="rounded border border-outline bg-surface p-gutter-md">
+              <svg viewBox="0 0 1000 110" class="w-full h-auto" role="img" aria-label="ESP32 wearable sensors streaming via MQTT broker to cloud ingestion and ML disease risk models">
+                <rect x="12" y="18" width="200" height="74" rx="6" fill="#241E1A" stroke="#3B322B"></rect>
+                <text x="28" y="45" fill="#D49854" font-family="Red Hat Mono, monospace" font-size="11">EDGE HARDWARE</text>
+                <text x="28" y="66" fill="#F6E4C2" font-family="Instrument Sans, sans-serif" font-size="14" font-weight="600">ESP32 Wearables</text>
+                <text x="28" y="82" fill="#C4B49A" font-family="Red Hat Mono, monospace" font-size="10">HR · SpO2 · Sleep</text>
+
+                <line x1="212" y1="55" x2="272" y2="55" stroke="#D49854" stroke-width="2"></line>
+                <rect x="272" y="18" width="200" height="74" rx="6" fill="#241E1A" stroke="#3B322B"></rect>
+                <text x="288" y="45" fill="#D49854" font-family="Red Hat Mono, monospace" font-size="11">TRANSPORT</text>
+                <text x="288" y="66" fill="#F6E4C2" font-family="Instrument Sans, sans-serif" font-size="14" font-weight="600">MQTT Ingestion</text>
+                <text x="288" y="82" fill="#C4B49A" font-family="Red Hat Mono, monospace" font-size="10">pub/sub telemetry</text>
+
+                <line x1="472" y1="55" x2="532" y2="55" stroke="#D49854" stroke-width="2"></line>
+                <rect x="532" y="18" width="200" height="74" rx="6" fill="#14100E" stroke="#D49854"></rect>
+                <text x="548" y="45" fill="#D49854" font-family="Red Hat Mono, monospace" font-size="11">RISK ENGINE</text>
+                <text x="548" y="66" fill="#F6E4C2" font-family="Instrument Sans, sans-serif" font-size="14" font-weight="600">RF + Neural Net</text>
+                <text x="548" y="82" fill="#EADDC2" font-family="Red Hat Mono, monospace" font-size="10">early risk scoring</text>
+
+                <line x1="732" y1="55" x2="792" y2="55" stroke="#7BDCB5" stroke-width="2"></line>
+                <rect x="792" y="18" width="196" height="74" rx="6" fill="#241E1A" stroke="#7BDCB5"></rect>
+                <text x="808" y="45" fill="#7BDCB5" font-family="Red Hat Mono, monospace" font-size="11">DIGITAL TWIN</text>
+                <text x="808" y="66" fill="#F6E4C2" font-family="Instrument Sans, sans-serif" font-size="14" font-weight="600">React Dashboard</text>
+                <text x="808" y="82" fill="#C4B49A" font-family="Red Hat Mono, monospace" font-size="10">live patient state</text>
+              </svg>
+            </div>
+
+            <div class="grid grid-cols-12 gap-gutter-xl">
+              <div class="col-span-6">
+                <p class="font-mono text-label-sm text-text-muted mb-gutter-xs" data-design-text-token="label-sm">ARCHITECTURE</p>
+                <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">
+                  Built an ESP32 → MQTT → cloud ingestion pipeline streaming real-time heart rate, SpO2, sleep, and activity into a digital-twin dashboard with Random Forest and neural-network early risk alerts.
+                </p>
+              </div>
+              <div class="col-span-6">
+                <p class="font-mono text-label-sm text-accent mb-gutter-xs" data-design-text-token="label-sm">PUBLICATION</p>
+                <p class="font-body text-body-md text-on-surface-container-low" data-design-text-token="body-md">
+                  Co-authored IEEE paper: <span class="italic">Digital Twin Framework for Early Disease Prediction Using ESP32 Wearables</span> (Sep 2026).
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 4: SOPHYRA — Asymmetric Editorial + Adaptive Path Diagram -->
+          <article class="grid grid-cols-12 gap-gutter-xl items-center">
+            <div class="col-span-5 flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="font-mono text-label-sm text-accent tabular-nums" data-design-text-token="label-sm">04 · 2025–26</span>
+                <span class="font-mono text-label-sm text-text-muted" data-design-text-token="label-sm">· RECKON 6.0 Finalist</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-on-canvas" data-design-text-token="headline-md">SOPHYRA — Adaptive Learning Engine</h3>
+              <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">
+                Built in 24 hours among 1,000+ teams at RECKON 6.0, Jodhpur. Generates personalized courses from a learner&#39;s topic and pace, recalibrating modules via quiz scores and YouTube API recommendations.
+              </p>
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span class="rounded border border-outline-subtle bg-surface-container-low px-gutter-sm py-gutter-xs font-mono text-label-sm text-text-secondary" data-design-text-token="label-sm">React.js</span>
+                <span class="rounded border border-outline-subtle bg-surface-container-low px-gutter-sm py-gutter-xs font-mono text-label-sm text-text-secondary" data-design-text-token="label-sm">YouTube API</span>
+              </div>
+              <a href="https://github.com/VishnuGadekar7/sophyra" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-accent hover:underline">
+                <span data-design-text-token="label-lg">View SOPHYRA source</span>
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_outward</span>
+              </a>
+            </div>
+
+            <div class="col-span-7 rounded-md border border-outline-subtle bg-surface-container-low p-gutter-lg">
+              <div class="flex items-center justify-between mb-gutter-md">
+                <span class="font-mono text-label-sm text-text-muted" data-design-text-token="label-sm">ADAPTIVE FEEDBACK LOOP</span>
+                <span class="font-mono text-label-sm text-accent tabular-nums" data-design-text-token="label-sm">1,000+ TEAMS · FINALIST</span>
+              </div>
+              <svg viewBox="0 0 600 130" class="w-full h-auto" role="img" aria-label="Adaptive learning loop connecting Topic and Pace to Course Graph, Quiz Score, and YouTube API curation">
+                <rect x="10" y="34" width="130" height="58" rx="6" fill="#241E1A" stroke="#3B322B"></rect>
+                <text x="24" y="59" fill="#F6E4C2" font-family="Instrument Sans, sans-serif" font-size="13" font-weight="600">Topic + Pace</text>
+                <text x="24" y="77" fill="#C4B49A" font-family="Red Hat Mono, monospace" font-size="10">Learner input</text>
+
+                <line x1="140" y1="63" x2="180" y2="63" stroke="#D49854" stroke-width="2"></line>
+                <rect x="180" y="34" width="145" height="58" rx="6" fill="#0E0A09" stroke="#D49854"></rect>
+                <text x="194" y="59" fill="#D49854" font-family="Red Hat Mono, monospace" font-size="11">Course Graph</text>
+                <text x="194" y="77" fill="#EADDC2" font-family="Red Hat Mono, monospace" font-size="10">Dynamic syllabus</text>
+
+                <line x1="325" y1="63" x2="365" y2="63" stroke="#D49854" stroke-width="2"></line>
+                <rect x="365" y="34" width="220" height="58" rx="6" fill="#241E1A" stroke="#3B322B"></rect>
+                <text x="380" y="59" fill="#F6E4C2" font-family="Instrument Sans, sans-serif" font-size="13" font-weight="600">Quiz + YouTube API</text>
+                <text x="380" y="77" fill="#C4B49A" font-family="Red Hat Mono, monospace" font-size="10">Recalibrates next module</text>
+
+                <path d="M 475 92 C 475 118, 252 118, 252 92" fill="none" stroke="#D49854" stroke-width="1.5" stroke-dasharray="4 4"></path>
+              </svg>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Experience Section -->
+      <section id="experience" class="py-section-lg border-b border-outline-subtle">
+        <div class="max-w-7xl mx-auto px-page-margin-desktop grid grid-cols-12 gap-gutter-xl">
+          <div class="col-span-4">
+            <h2 class="font-headline text-headline-lg text-on-canvas mb-gutter-sm" data-design-text-token="headline-lg">Experience</h2>
+            <p class="font-body text-body-md text-text-secondary text-pretty" data-design-text-token="body-md">
+              Production debugging, LLM dataset pipelines, and database performance work across three internships.
+            </p>
+          </div>
+
+          <div class="col-span-8 flex flex-col divide-y divide-outline-subtle border-t border-b border-outline-subtle">
+            <div class="py-gutter-lg grid grid-cols-12 gap-gutter-md">
+              <div class="col-span-4">
+                <p class="font-mono text-label-sm text-accent tabular-nums" data-design-text-token="label-sm">JUN – AUG 2026</p>
+                <h3 class="font-title text-title-lg text-on-canvas mt-gutter-xs" data-design-text-token="title-lg">AI Intern</h3>
+                <p class="font-body text-body-md text-text-muted" data-design-text-token="body-md">TechMahindra Makers Lab</p>
+              </div>
+              <div class="col-span-8">
+                <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">
+                  Built a data pipeline converting Class 1–12 textbooks into structured multilingual Q&amp;A datasets for LLM fine-tuning, enforcing deduplication and language consistency checks.
+                </p>
+              </div>
+            </div>
+
+            <div class="py-gutter-lg grid grid-cols-12 gap-gutter-md">
+              <div class="col-span-4">
+                <p class="font-mono text-label-sm text-accent tabular-nums" data-design-text-token="label-sm">JAN – MAY 2026</p>
+                <h3 class="font-title text-title-lg text-on-canvas mt-gutter-xs" data-design-text-token="title-lg">Full Stack Developer</h3>
+                <p class="font-body text-body-md text-text-muted" data-design-text-token="body-md">Digitize Planet</p>
+              </div>
+              <div class="col-span-8">
+                <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">
+                  Troubleshot client-reported issues on a production React, Node.js, and MongoDB portal—cutting average query execution time by ~30% and media loading overhead by ~40%.
+                </p>
+              </div>
+            </div>
+
+            <div class="py-gutter-lg grid grid-cols-12 gap-gutter-md">
+              <div class="col-span-4">
+                <p class="font-mono text-label-sm text-accent tabular-nums" data-design-text-token="label-sm">JUN – JUL 2025</p>
+                <h3 class="font-title text-title-lg text-on-canvas mt-gutter-xs" data-design-text-token="title-lg">Web Developer</h3>
+                <p class="font-body text-body-md text-text-muted" data-design-text-token="body-md">Cognifyz</p>
+              </div>
+              <div class="col-span-8">
+                <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">
+                  Built Python and FastAPI REST APIs for a stock prediction web application and shipped features in Agile sprints.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills, Credentials & Education -->
+      <section id="skills" class="py-section-lg border-b border-outline-subtle">
+        <div class="max-w-7xl mx-auto px-page-margin-desktop grid grid-cols-12 gap-gutter-xl">
+          <div class="col-span-7 flex flex-col gap-gutter-lg">
+            <h2 class="font-headline text-headline-lg text-on-canvas" data-design-text-token="headline-lg">Technical Stack</h2>
+            <div class="grid grid-cols-2 gap-gutter-lg">
+              <div class="rounded border border-outline-subtle bg-surface-container-low p-gutter-md">
+                <h3 class="font-mono text-label-sm text-accent mb-gutter-sm" data-design-text-token="label-sm">SYSTEM DESIGN &amp; INTEGRATION</h3>
+                <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">REST APIs, Webhooks, Message Queuing, Retry Handling, Proxy Layer, Socket.io, MQTT</p>
+              </div>
+              <div class="rounded border border-outline-subtle bg-surface-container-low p-gutter-md">
+                <h3 class="font-mono text-label-sm text-accent mb-gutter-sm" data-design-text-token="label-sm">ML &amp; DATA PIPELINES</h3>
+                <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">PyTorch, TransUNet, Attention U-Net, OpenCV, Random Forest, LLM Fine-Tuning Datasets</p>
+              </div>
+              <div class="rounded border border-outline-subtle bg-surface-container-low p-gutter-md">
+                <h3 class="font-mono text-label-sm text-accent mb-gutter-sm" data-design-text-token="label-sm">BACKEND &amp; FRONTEND</h3>
+                <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">Python, JavaScript, SQL, FastAPI, Node.js, React.js, Next.js, Tailwind CSS</p>
+              </div>
+              <div class="rounded border border-outline-subtle bg-surface-container-low p-gutter-md">
+                <h3 class="font-mono text-label-sm text-accent mb-gutter-sm" data-design-text-token="label-sm">DATABASES &amp; CLOUD</h3>
+                <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">PostgreSQL, MySQL, MongoDB, Query Optimization, Google BigQuery, AWS, Docker</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-span-5 flex flex-col gap-gutter-lg">
+            <h2 class="font-headline text-headline-lg text-on-canvas" data-design-text-token="headline-lg">Credentials</h2>
+            <div class="rounded border border-outline-subtle bg-surface-container-low p-gutter-lg flex flex-col gap-gutter-md">
+              <div>
+                <p class="font-mono text-label-sm text-accent" data-design-text-token="label-sm">EDUCATION</p>
+                <p class="font-title text-title-lg text-on-surface-container-low mt-gutter-xs" data-design-text-token="title-lg">B.Tech Computer Engineering</p>
+                <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">AISSMS IOIT, Pune · 2023–2027 · CGPA 7.42/10</p>
+              </div>
+              <div class="border-t border-outline-subtle pt-gutter-md flex flex-col gap-gutter-sm">
+                <p class="font-mono text-label-sm text-accent" data-design-text-token="label-sm">HIGHLIGHTS</p>
+                <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">Shortlisted — SuperHack by AWS (2025)</p>
+                <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">Finalist — RECKON 6.0, Jodhpur (1,000+ teams)</p>
+                <p class="font-body text-body-md text-text-secondary tabular-nums" data-design-text-token="body-md">200+ LeetCode solved · HackerRank 5-star SQL</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Contact Footer -->
+    <footer id="contact" class="py-section-sm bg-surface">
+      <div class="max-w-7xl mx-auto px-page-margin-desktop flex flex-wrap items-center justify-between gap-gutter-lg">
+        <div>
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Let&#39;s build reliable systems together.</h2>
+          <p class="font-mono text-mono-sm text-text-muted mt-gutter-xs" data-design-text-token="mono-sm">vishnugadekar1132@gmail.com · +91 88067 20107</p>
+        </div>
+        <div class="flex items-center gap-gutter-md">
+          <a href="https://github.com/VishnuGadekar7" target="_blank" rel="noopener noreferrer" class="rounded border border-outline bg-surface-container-low px-gutter-md py-gutter-sm font-label text-label-lg text-on-surface-container-low hover:border-accent" data-design-text-token="label-lg">GitHub</a>
+          <a href="https://www.linkedin.com/in/vishnu-gadekar7" target="_blank" rel="noopener noreferrer" class="rounded border border-outline bg-surface-container-low px-gutter-md py-gutter-sm font-label text-label-lg text-on-surface-container-low hover:border-accent" data-design-text-token="label-lg">LinkedIn</a>
+          <a href="https://leetcode.com/u/vishnuGadekar/" target="_blank" rel="noopener noreferrer" class="rounded border border-outline bg-surface-container-low px-gutter-md py-gutter-sm font-label text-label-lg text-on-surface-container-low hover:border-accent" data-design-text-token="label-lg">LeetCode</a>
+        </div>
+      </div>
+    </footer>
+
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var themeBtn = document.getElementById('theme-toggle-desktop');
+      var themeIcon = document.getElementById('theme-icon-desktop');
+      var themeLabel = document.getElementById('theme-label-desktop');
+      if (themeBtn) {
+        themeBtn.addEventListener('click', function () {
+          var isDark = document.documentElement.classList.toggle('dark');
+          if (themeLabel) themeLabel.textContent = isDark ? 'Night' : 'Day';
+          if (themeIcon) themeIcon.textContent = isDark ? 'dark_mode' : 'light';
+        });
+      }
+
+      var btn = document.getElementById('sim-toggle-btn');
+      var dot = document.getElementById('sim-dot');
+      var label = document.getElementById('sim-label');
+      var serverBox = document.getElementById('server-box');
+      var serverPill = document.getElementById('server-pill');
+      var serverText = document.getElementById('server-status-text');
+      var egressPulse = document.getElementById('egress-pulse');
+      var metricQueue = document.getElementById('metric-queue');
+      var outage = false;
+
+      if (btn) {
+        btn.addEventListener('click', function () {
+          outage = !outage;
+          if (outage) {
+            dot.classList.remove('bg-success');
+            dot.classList.add('bg-error');
+            label.textContent = 'Restore target server';
+            serverBox.setAttribute('stroke', '#EE5A43');
+            serverPill.setAttribute('fill', '#EE5A43');
+            serverText.setAttribute('fill', '#0E0A09');
+            serverText.textContent = '503 · QUEUED';
+            egressPulse.setAttribute('stroke', '#EE5A43');
+            metricQueue.textContent = '3 events buffered safely';
+          } else {
+            dot.classList.remove('bg-error');
+            dot.classList.add('bg-success');
+            label.textContent = 'Simulate server outage';
+            serverBox.setAttribute('stroke', '#7BDCB5');
+            serverPill.setAttribute('fill', '#7BDCB5');
+            serverText.setAttribute('fill', '#0E0A09');
+            serverText.textContent = '200 OK · 14ms';
+            egressPulse.setAttribute('stroke', '#7BDCB5');
+            metricQueue.textContent = 'At-least-once · 0 lost';
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
